@@ -1,34 +1,34 @@
-# 🍿 SnackShop - Website Bán Đồ Ăn Vặt
+# SnackShop - Website Bán Đồ Ăn Vặt
 
 **SnackShop** là dự án xây dựng website bán đồ ăn vặt sử dụng Django và JavaScript, nhằm mô phỏng một hệ thống thương mại điện tử cơ bản.
 
 ---
 
-## 📌 Giới thiệu
+## Giới thiệu
 Hệ thống cho phép người dùng trải nghiệm mua sắm trực tuyến mượt mà với các tính năng:
 * Xem danh sách và tìm kiếm sản phẩm.
 * Quản lý giỏ hàng thông minh.
 * Đặt hàng trực tuyến nhanh chóng.
 * Giao diện quản trị (Admin) mạnh mẽ để quản lý sản phẩm và đơn hàng.
 
-## 🎯 Mục tiêu dự án
+## Mục tiêu dự án
 Xây dựng một website bán đồ ăn vặt hoàn chỉnh với các chức năng cơ bản của một hệ thống thương mại điện tử.
 
-### 👤 Đối với người dùng
+### Đối với người dùng
 - [x] Đăng ký / Đăng nhập tài khoản.
 - [x] Xem danh sách & chi tiết sản phẩm.
 - [x] Tìm kiếm sản phẩm yêu thích.
 - [x] Thêm/Cập nhật/Xóa sản phẩm trong giỏ hàng.
 - [x] Đặt hàng trực tuyến.
 
-### 🔐 Đối với quản trị viên (Admin)
+### Đối với quản trị viên (Admin)
 - [x] Thêm / Sửa / Xóa sản phẩm.
 - [x] Quản lý đơn hàng từ khách hàng.
 - [x] Quản lý thông tin người dùng.
 
 ---
 
-## ⚙️ Công nghệ sử dụng
+## Công nghệ sử dụng
 
 | Thành phần | Công nghệ |
 | :--- | :--- |
@@ -40,7 +40,7 @@ Xây dựng một website bán đồ ăn vặt hoàn chỉnh với các chức n
 
 ---
 
-## 📅 Kế hoạch thực hiện
+## Kế hoạch thực hiện
 
 | Tuần | Nội dung công việc |
 | :---: | :--- |
@@ -55,7 +55,7 @@ Xây dựng một website bán đồ ăn vặt hoàn chỉnh với các chức n
 
 ---
 
-## 🚀 Cài đặt và chạy dự án
+## Cài đặt và chạy dự án
 
 Dùng các lệnh sau để triển khai dự án ở máy cục bộ:
 
